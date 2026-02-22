@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-church-50: #f0f4f8;
+  --color-church-100: #d9e2ec;
+  --color-church-200: #bcccdc;
+  --color-church-300: #9fb3c8;
+  --color-church-400: #829ab1;
+  --color-church-500: #627d98;
+  --color-church-600: #486581;
+  --color-church-700: #334e68;
+  --color-church-800: #243b53;
+  --color-church-900: #102a43;
+  --color-church-accent: #c7a94d;
+
+  --font-sans: "Inter", "system-ui", "sans-serif";
+}
+
+:root {
+  --church-blue: #102a43;
+  --church-accent: #c7a94d;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1a202c;
+  font-family: var(--font-sans);
+}
+
+/* Premium Glassmorphism */
+.glass {
+  background-color: rgb(255 255 255 / 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(255 255 255 / 0.2);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+}
+
+.glass-dark {
+  background-color: var(--color-church-900);
+  backdrop-filter: blur(16px);
+  opacity: 0.8;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-church-200);
+  border-radius: 9999px;
+}
